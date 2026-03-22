@@ -1,0 +1,12 @@
+[project]
+name = "ToneItDownHalo"
+version = "1"
+authors = [{ name = "GibbousWaximus" }]
+description = "Tries to fix Harlowes green tree Halo sidekick visual impact, particularly in multiplayer. Destroys Halos not attached to your PC - this probably does not work well with multiple Harlowes in a party running the skill. Also hides Halo and turns off several Halo effects."
+
+[tool.sdkmod]
+name = "toneitdownhalo"
+license = {name = "GPL3", url = "https://choosealicense.com/licenses/gpl-3.0/" }
+download = ""
+version = "1"
+coop_support = "HostOnly"
